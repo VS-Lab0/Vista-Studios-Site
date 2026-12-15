@@ -54,8 +54,7 @@ img{display:block;max-width:100%}
 .band-in{max-width:1100px;margin:0 auto;display:grid;gap:34px}
 .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
 .mark{display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px;min-width:0}
-.mark a{display:block;flex:none}
-.logo{display:block;width:112px;height:20px;background:var(--fg);-webkit-mask:url("../img/logo-vista.png") left center/contain no-repeat;mask:url("../img/logo-vista.png") left center/contain no-repeat}
+.logo{display:block;flex:none;width:112px;height:20px;background:var(--fg);-webkit-mask:url("../img/logo-vista.png") left center/contain no-repeat;mask:url("../img/logo-vista.png") left center/contain no-repeat}
 .mark small{display:block;font-weight:500;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;line-height:1.2}
 .mark .div{width:1px;height:26px;background:var(--line2)}
 .sync{justify-self:center;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--glass-b);box-shadow:var(--shadow);font-size:12.5px;font-weight:600;color:var(--muted);white-space:nowrap}
@@ -221,7 +220,7 @@ textarea{resize:vertical;min-height:80px}
 <header class="band">
   <div class="band-in">
     <div class="top">
-      <div class="mark"><a href="../" aria-label="Site da Vista Studios"><span class="logo"></span></a><span class="div"></span><span>CRM Comercial<small>Prospecção e follow-ups</small></span></div>
+      <div class="mark"><span class="logo" role="img" aria-label="Vista Studios"></span><span class="div"></span><span>CRM Comercial<small>Prospecção e follow-ups</small></span></div>
       <span class="sync" id="sync"><i></i><span id="sync-t">…</span></span>
       <div class="top-r">
         <button class="btn btn-ghost" id="btn-out" hidden>Sair</button>
